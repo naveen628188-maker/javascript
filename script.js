@@ -28,4 +28,8 @@ else
 {
     console.log("chee kadhu");
 }
-
+var data= [10,34.242,"hello",true]
+for(let index =0;index < data.length; index++)
+{
+    console.log(data[index]);
+}
